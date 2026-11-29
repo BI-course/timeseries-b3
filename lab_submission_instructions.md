@@ -5,6 +5,7 @@
 ## Student Details
 
 **Name of the team on GitHub Classroom:**
+   Group b3
 
 **Team Member Contributions:**
 
@@ -47,6 +48,14 @@
 | **Student ID:**                                                                                    |  [168944] |
 | **Name:**                                                                                          |  [Njuguna Bernard Maina]  |
 | **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** | I built the Power BI dashboard from forecast_intermediate.csv. It has a line chart of the actual price against the naive, ARIMA and Gradient Boosting forecasts with the 10%–90% range, a table of the forecast values for the four horizons, an error table with RMSE and MAE for each method next to the naive forecast, and cards for the error gap, a plain verdict and the coverage of the range. A horizon slicer switches the whole page between 1, 5, 21 and 63 days. I checked my DAX measures against Member 4's results. For example, at 1 day Gradient Boosting's RMSE is 6.25 against 5.79 for naive (+8.0%), and at 63 days the gap is +17.4%. The dashboard shows that no model beats the naive forecast, and that the 80% range covered only 77.9% of outcomes at 1 day and 61.6% at 63 days. I learned that RMSE needs a row-by-row calculation in DAX rather than a simple average, that ARIMA and Ridge exist only at the 1-day horizon so their measures must return blank elsewhere, and that a dashboard with no horizon selected mixes the horizons and gives misleading results (it made ARIMA look 78% better than naive), so the slicer is set to a single selection. |
+
+**Member 6**
+
+| **Details**                                                                                        | **Comment** |
+| :------------------------------------------------------------------------------------------------- | :---------- |
+| **Student ID:**                                                                                    | 166994 |
+| **Name:**                                                                                          |  Cindy Gichuhi  |
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** | I integrated the team's code, wrote the executive summary verdict for the portfolio manager, and recorded the final video demonstration. For the integration, I restarted the kernel and ran the team's notebooks from top to bottom, ran the tests in tests/test_lab.py (8 passed), and checked the rules that cap the grade: every result table has a naive forecast row, validation is walk-forward with no shuffling, the look-ahead check passes, and the target is MSFT and not NVDA. I wrote the half-page verdict for the portfolio manager in verdict.md. It explains the Diebold-Mariano results and says that no model beats the naive forecast: Ridge (p = 0.010) and Gradient Boosting (p below 0.001) are significantly worse at 1 day, ARIMA is the same as naive, and the 63-day range of about $506 to $670 held the real price only 61.6% of the time instead of 80%. I recorded the 4-minute video, which shows the stock and the data quality report, the main result table against the naive forecast, and the Power BI dashboard. I learned that a model that cannot beat 'tomorrow equals today' is a valid and useful result if it is reported honestly, that the notebooks depend on each other's output files so the run order matters, and that a forecast range must be tested for coverage before it is trusted. |
 
 ## Scenario
 
@@ -180,7 +189,9 @@ For all three tiers, submit the link to a short video (not more than 4 minutes) 
 
 | **Key**                | **Value** |
 | :--------------------- | :-------- |
-| **Link to the video:** |           |
+| **Link to the video:** | https://drive.google.com/file/d/17-awG2nv2_HjBTl1DtJQos7WP9eaavU6/view?usp=drive_link |
+
+**Written verdict:** see `verdict.md` in the root of this repository.
 
 ---
 
